@@ -31,7 +31,8 @@ def main():
         engine.handle_input()
         engine.update()
         engine.render(SCREEN)
-
+        engine.handle_replay_input()
+        
         pygame.display.flip()
         clock.tick(FPS)
 
