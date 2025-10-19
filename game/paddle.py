@@ -8,13 +8,16 @@ class Paddle:
         self.height = height
         self.speed = 7
 
+    #move code
     def move(self, dy, screen_height):
         self.y += dy
         self.y = max(0, min(self.y, screen_height - self.height))
 
+
     def rect(self):
         return pygame.Rect(self.x, self.y, self.width, self.height)
 
+    #auto track code
     def auto_track(self, ball, screen_height):
         if ball.y < self.y:
             self.move(-self.speed, screen_height)
